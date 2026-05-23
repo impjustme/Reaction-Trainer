@@ -109,15 +109,9 @@ APASA START
 ```text
 reaction-trainer/
   README.md
-  CHANGELOG.md
   platformio.ini
-  upload.bat
   src/
-    main.c
   images/
-    reaction-trainer.png
-    schemabloc.png
-  hardware/
 ```
 
 ## Requirements
